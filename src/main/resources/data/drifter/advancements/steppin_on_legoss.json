@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:shatter_sand"
+    },
+    "title": {
+      "translate": "advancements.steppin_on_legoss.title"
+    },
+    "description": {
+      "translate": "advancements.steppin_on_legoss.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "steppin_on_legoss_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "drifter:glass_wastes"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "drifter:to_you_in_2000_years"
+}

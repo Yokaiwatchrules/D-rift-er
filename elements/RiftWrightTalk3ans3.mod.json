@@ -1,0 +1,132 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_box_1.png",
+          "use1Xscale": false,
+          "x": 28,
+          "y": -60
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Rightwright3drender"
+          },
+          "scale": 80,
+          "rotationX": 45,
+          "followMouseMovement": false,
+          "x": 366,
+          "y": 214
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_riftwright",
+          "text": {
+            "fixedValue": "Riftwright"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 47,
+          "y": 128
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hrrrm_not_every_day_someone_stu",
+          "text": {
+            "fixedValue": "Some board? Ha! This ain’t your grandpappy’s rusty wagon."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 152
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next",
+          "image": "tinker_next.png",
+          "hoveredImage": "tinker_next_hover.png",
+          "onClick": {
+            "name": "Rift3to4"
+          },
+          "x": 132,
+          "y": 116
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_youll_glide_drift_and_dance_c",
+          "text": {
+            "fixedValue": "You’ll glide, drift, and dance circles around the ground-"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 161
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_youre_trudging_on",
+          "text": {
+            "fixedValue": "-you’re trudging on. Once you ride one, you’ll never-"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 170
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_bother_dragging_your_feet_again",
+          "text": {
+            "fixedValue": "-bother dragging your feet again."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 179
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

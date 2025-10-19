@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aca",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shard"
+    },
+    "b": {
+      "item": "drifter:blank_mirror_sigil"
+    },
+    "c": {
+      "item": "drifter:prism_dust"
+    }
+  },
+  "result": {
+    "item": "drifter:sigil_of_reflection",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "background": "drifter:textures/screens/drifter_brick.png",
+    "icon": {
+      "item": "drifter:basic_drifter_board"
+    },
+    "title": {
+      "translate": "advancements.youve_got_a_friend_in_me.title"
+    },
+    "description": {
+      "translate": "advancements.youve_got_a_friend_in_me.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "youve_got_a_friend_in_me_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

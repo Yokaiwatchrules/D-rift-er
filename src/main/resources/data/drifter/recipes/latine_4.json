@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "drifter:latine_smithing_template"
+  },
+  "base": {
+    "item": "drifter:tungsten_boots"
+  },
+  "addition": {
+    "item": "drifter:latine_ingot"
+  },
+  "result": {
+    "item": "drifter:latine_boots"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "abb",
+    "bb "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:latine_scrap"
+    },
+    "b": {
+      "item": "drifter:tungsten_ingot"
+    }
+  },
+  "result": {
+    "item": "drifter:latine_ingot",
+    "count": 1
+  }
+}

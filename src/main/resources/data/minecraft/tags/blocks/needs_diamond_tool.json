@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:tungsten_block",
+    "drifter:chrome_block",
+    "drifter:chrome_ore"
+  ]
+}

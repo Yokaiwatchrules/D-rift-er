@@ -1,0 +1,7 @@
+{
+  "parent": "drifter:custom/tungstein",
+  "textures": {
+    "1": "drifter:block/tungstein",
+    "particle": "drifter:item/cyro_bucket"
+  }
+}

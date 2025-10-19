@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:portal_rifter"
+    },
+    "title": {
+      "translate": "advancements.to_you_in_2000_years.title"
+    },
+    "description": {
+      "translate": "advancements.to_you_in_2000_years.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "to_you_in_2000_years_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "drifter:the_rift"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "recipes": [
+      "drifter:tutnt",
+      "drifter:chrome_ore_smelting",
+      "drifter:s_1",
+      "drifter:s_2",
+      "drifter:s_3",
+      "drifter:s_4",
+      "drifter:s_5",
+      "drifter:furncae",
+      "drifter:sax_1",
+      "drifter:sax_2",
+      "drifter:sax_3",
+      "drifter:sax_4",
+      "drifter:arbor_wood_recipe",
+      "drifter:arbor_planks_log_recipe",
+      "drifter:arbor_planks_wood_recipe",
+      "drifter:arbor_stairs_recipe",
+      "drifter:arbor_slab_recipe",
+      "drifter:arbor_fence_gate_recipe",
+      "drifter:arbor_fence_recipe",
+      "drifter:arbor_pressure_plate_recipe",
+      "drifter:arbor_button_recipe",
+      "drifter:arbor_stick_recipe"
+    ]
+  },
+  "parent": "drifter:youve_got_a_friend_in_me"
+}

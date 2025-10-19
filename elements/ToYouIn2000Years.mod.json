@@ -1,0 +1,48 @@
+{
+  "_fv": 60,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "To You, in 2000 Years.",
+    "achievementDescription": "Travel to The Future Through The Rift!",
+    "achievementIcon": {
+      "value": "CUSTOM:PortalRifter"
+    },
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [
+      "Tutnt",
+      "ChromeOreSmelting",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "Furncae",
+      "Sax1",
+      "Sax2",
+      "Sax3",
+      "Sax4",
+      "ArborWoodRecipe",
+      "ArborPlanksLogRecipe",
+      "ArborPlanksWoodRecipe",
+      "ArborStairsRecipe",
+      "ArborSlabRecipe",
+      "ArborFenceGateRecipe",
+      "ArborFenceRecipe",
+      "ArborPressurePlateRecipe",
+      "ArborButtonRecipe",
+      "ArborStickRecipe"
+    ],
+    "rewardFunction": "No function",
+    "rewardXP": 0,
+    "achievementType": "task",
+    "parent": {
+      "value": "CUSTOM:YouveGotAFriendInMe"
+    },
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"dimension_entered\"><field name=\"dimension\">CUSTOM:TheRift</field></block></next></block></xml>"
+  }
+}

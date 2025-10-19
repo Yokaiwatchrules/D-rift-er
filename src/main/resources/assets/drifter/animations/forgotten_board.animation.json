@@ -1,0 +1,23 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"ride": {
+			"loop": true,
+			"bones": {
+				"bone": {
+					"rotation": [0, "query.rotation_to_camera(1) - query.body_y_rotation", 0]
+				},
+				"right_wing": {
+					"rotation": [0, -90, 0]
+				},
+				"left_wwwing": {
+					"rotation": [0, 90, 0]
+				},
+				"bone8": {
+					"rotation": [0, -90, 0]
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

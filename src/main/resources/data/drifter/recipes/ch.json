@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:chrome_ingot"
+    },
+    "b": {
+      "item": "drifter:chromite"
+    },
+    "c": {
+      "item": "drifter:rift_shard"
+    }
+  },
+  "result": {
+    "item": "drifter:chromedge",
+    "count": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "rift_enter": {
+    "subtitle": "subtitles.rift_enter",
+    "sounds": [
+      {
+        "name": "drifter:p4gsfx",
+        "stream": false
+      }
+    ]
+  },
+  "glass_die": {
+    "subtitle": "subtitles.glass_die",
+    "sounds": [
+      {
+        "name": "drifter:die",
+        "stream": false
+      }
+    ]
+  },
+  "glass_idle": {
+    "subtitle": "subtitles.glass_idle",
+    "sounds": [
+      {
+        "name": "drifter:mp3",
+        "stream": false
+      }
+    ]
+  },
+  "glass_live": {
+    "subtitle": "subtitles.glass_live",
+    "sounds": [
+      {
+        "name": "drifter:alive",
+        "stream": false
+      }
+    ]
+  },
+  "reflect": {
+    "subtitle": "subtitles.reflect",
+    "sounds": [
+      {
+        "name": "drifter:reflect",
+        "stream": false
+      }
+    ]
+  },
+  "shattered_time": {
+    "subtitle": "subtitles.shattered_time",
+    "sounds": [
+      {
+        "name": "drifter:cursed_ahh_beat",
+        "stream": true
+      }
+    ]
+  },
+  "shattered_cry": {
+    "subtitle": "subtitles.shattered_cry",
+    "sounds": [
+      {
+        "name": "drifter:shattered_crystals",
+        "stream": true
+      }
+    ]
+  },
+  "pittheis": {
+    "subtitle": "subtitles.pittheis",
+    "sounds": [
+      {
+        "name": "drifter:dione",
+        "stream": true
+      }
+    ]
+  },
+  "oblitus": {
+    "subtitle": "subtitles.oblitus",
+    "sounds": [
+      {
+        "name": "drifter:forgotten_song",
+        "stream": true
+      }
+    ]
+  },
+  "forgot_1_amb": {
+    "subtitle": "subtitles.forgot_1_amb",
+    "sounds": [
+      {
+        "name": "drifter:forgotten_background",
+        "stream": false
+      }
+    ]
+  },
+  "forgot_2_amb": {
+    "subtitle": "subtitles.forgot_2_amb",
+    "sounds": [
+      {
+        "name": "drifter:forgot_foresst_semi",
+        "stream": false
+      }
+    ]
+  }
+}

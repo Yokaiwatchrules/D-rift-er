@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:shatter_ring",
+    "drifter:shattermaul",
+    "drifter:crystaff_spear",
+    "drifter:crystal_ball",
+    "drifter:mirror_chestplate",
+    "drifter:mirror_leggings",
+    "drifter:mirror_boots",
+    "drifter:mirror_helmet",
+    "drifter:shatter_blade",
+    "drifter:shatter_battle_axe",
+    "drifter:mirage_rune"
+  ]
+}

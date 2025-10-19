@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "drifter:block/tall_nescio_grass"
+    },
+    "half=lower": {
+      "model": "drifter:block/tall_nescio_grass_bottom"
+    }
+  }
+}

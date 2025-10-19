@@ -1,0 +1,66 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.rifter",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "all",
+					"pivot": [0, -2, 19]
+				},
+				{
+					"name": "board",
+					"parent": "all",
+					"pivot": [0, 0, -5],
+					"cubes": [
+						{"origin": [-6, 0, -16], "size": [12, 2, 32], "uv": [0, 0]},
+						{"origin": [-9, -0.5, -14], "size": [3, 3, 3], "uv": [13, 13]},
+						{"origin": [6, -0.5, -14], "size": [3, 3, 3], "uv": [13, 13], "mirror": true}
+					]
+				},
+				{
+					"name": "booster",
+					"parent": "board",
+					"pivot": [0, 0, 13],
+					"cubes": [
+						{"origin": [-2, 0.01, 11], "size": [4, 3, 6], "uv": [0, 0]},
+						{"origin": [-6.1, -0.5, 9], "size": [3, 3, 10], "uv": [0, 19]},
+						{"origin": [3.1, -0.5, 9], "size": [3, 3, 10], "uv": [0, 19], "mirror": true}
+					]
+				},
+				{
+					"name": "wing",
+					"parent": "booster",
+					"pivot": [0, 0, -3]
+				},
+				{
+					"name": "right_wing",
+					"parent": "wing",
+					"pivot": [-8.5, 1, -10.5],
+					"rotation": [0, 90, 0],
+					"cubes": [
+						{"origin": [-30.58579, -1, -30], "size": [3, 3, 10], "pivot": [-27.5, 1, -10.5], "rotation": [0, -90, 0], "uv": [57, 6]},
+						{"origin": [-28.4943, 0.999, -31.01956], "size": [6, 0, 10], "pivot": [-28.5, 1, -10.5], "rotation": [0, -90, 0], "uv": [6, 19]}
+					]
+				},
+				{
+					"name": "left_wwwing",
+					"parent": "wing",
+					"pivot": [8.5, 1, -10.5],
+					"rotation": [0, -90, 0],
+					"cubes": [
+						{"origin": [21.4943, 0.999, -31.01956], "size": [6, 0, 10], "pivot": [27.5, 1, -10.5], "rotation": [0, 90, 0], "uv": [6, 19], "mirror": true},
+						{"origin": [27, -1, -30], "size": [3, 3, 10], "pivot": [27.5, 1, -10.5], "rotation": [0, 90, 0], "uv": [57, 6], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

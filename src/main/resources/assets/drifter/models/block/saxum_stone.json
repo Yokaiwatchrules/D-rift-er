@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/saxum",
+    "up": "drifter:block/saxum",
+    "north": "drifter:block/saxum",
+    "east": "drifter:block/saxum",
+    "south": "drifter:block/saxum",
+    "west": "drifter:block/saxum",
+    "particle": "drifter:block/saxum"
+  },
+  "render_type": "solid"
+}

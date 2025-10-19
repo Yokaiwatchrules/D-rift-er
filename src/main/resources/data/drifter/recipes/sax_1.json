@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:saxum_stone"
+    }
+  },
+  "result": {
+    "item": "drifter:saxum_bricks",
+    "count": 4
+  }
+}

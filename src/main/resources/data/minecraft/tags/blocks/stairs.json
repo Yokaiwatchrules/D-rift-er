@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:saxum_brick_stairs",
+    "drifter:arbor_stairs",
+    "drifter:saxum_stone_stairss",
+    "drifter:smooth_shatter_sandstone_stairs",
+    "drifter:shatter_sandstone_stairs"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/rift_side",
+    "up": "drifter:block/rift_table",
+    "north": "drifter:block/rift_bot",
+    "east": "drifter:block/rift_bot",
+    "south": "drifter:block/rift_bot",
+    "west": "drifter:block/rift_bot",
+    "particle": "drifter:block/rift_side"
+  },
+  "render_type": "solid"
+}

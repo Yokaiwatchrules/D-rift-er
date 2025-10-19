@@ -1,0 +1,28 @@
+{
+  "_fv": 60,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:ShatterSandstoneStairs"
+    },
+    "showParticles": false,
+    "actionSound": {
+      "value": "entity.enderdragon_fireball.explode"
+    },
+    "igniteFire": false,
+    "power": 0.81,
+    "damage": 12.0,
+    "knockback": 5,
+    "entityModel": "Modeltungsten_shot",
+    "customModelTexture": "latine_shot.png",
+    "onHitsBlock": {
+      "name": "ChromeshellsProjectileHitsBlock"
+    },
+    "onHitsEntity": {
+      "name": "Latimnshelhitentity"
+    },
+    "onFlyingTick": {
+      "name": "TungsteinTungstenWhileProjectileFlyingTick"
+    }
+  }
+}

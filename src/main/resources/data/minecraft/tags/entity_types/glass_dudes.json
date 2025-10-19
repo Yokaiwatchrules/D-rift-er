@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:glintling",
+    "drifter:gleamer",
+    "drifter:shattered_sentinel",
+    "drifter:shardling",
+    "drifter:aithre",
+    "drifter:fractalis"
+  ]
+}

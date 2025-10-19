@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:latine_ingot"
+    },
+    "b": {
+      "item": "drifter:frei_dust"
+    }
+  },
+  "result": {
+    "item": "drifter:latine_shell",
+    "count": 16
+  }
+}

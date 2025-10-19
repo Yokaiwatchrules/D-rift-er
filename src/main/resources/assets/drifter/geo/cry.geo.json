@@ -1,0 +1,31 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.bal",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 2.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0, 13, 0],
+					"cubes": [
+						{"origin": [-13, -1, -13], "size": [26, 26, 26], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone2",
+					"pivot": [0, 13, 0],
+					"cubes": [
+						{"origin": [-10, -1, -10], "size": [20, 36, 20], "uv": [0, 72]}
+					]
+				}
+			]
+		}
+	]
+}

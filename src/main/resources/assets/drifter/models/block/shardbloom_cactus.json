@@ -1,0 +1,9 @@
+{
+  "parent": "drifter:custom/cactus_1",
+  "textures": {
+    "all": "drifter:block/azule_actus",
+    "particle": "drifter:block/azule_actus",
+    "6": "drifter:block/azule_actus"
+  },
+  "render_type": "translucent"
+}

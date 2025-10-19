@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/shatter_sand",
+    "up": "drifter:block/shatter_sand",
+    "north": "drifter:block/shatter_sand",
+    "east": "drifter:block/shatter_sand",
+    "south": "drifter:block/shatter_sand",
+    "west": "drifter:block/shatter_sand",
+    "particle": "drifter:block/shatter_sand"
+  },
+  "render_type": "solid"
+}

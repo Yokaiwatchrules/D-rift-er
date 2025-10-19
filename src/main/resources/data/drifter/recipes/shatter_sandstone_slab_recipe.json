@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_slab",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_sandstone_planks"
+    }
+  },
+  "result": {
+    "item": "drifter:shatter_sandstone_slab",
+    "count": 6
+  }
+}

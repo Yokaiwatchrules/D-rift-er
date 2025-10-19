@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:portal_rifter"
+    },
+    "title": {
+      "translate": "advancements.home_sweet_home.title"
+    },
+    "description": {
+      "translate": "advancements.home_sweet_home.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "home_sweet_home_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "drifter:to_you_in_2000_years"
+}

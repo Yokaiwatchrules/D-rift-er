@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shards"
+    },
+    "b": {
+      "item": "drifter:prism_dust"
+    }
+  },
+  "result": {
+    "item": "drifter:shatter_shell",
+    "count": 16
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/spa_glaa_top",
+    "up": "drifter:block/val_glaa_top",
+    "north": "drifter:block/val_gla_side",
+    "east": "drifter:block/val_gla_side",
+    "south": "drifter:block/val_gla_side",
+    "west": "drifter:block/val_gla_side",
+    "particle": "drifter:block/spa_glaa_top"
+  },
+  "render_type": "cutout"
+}

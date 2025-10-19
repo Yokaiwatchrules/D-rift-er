@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "drifter:blocks/saxum_stone",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "drifter:saxum_stone"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "5": "azule_cactus_2"
+      },
+      "name": "default"
+    }
+  }
+}

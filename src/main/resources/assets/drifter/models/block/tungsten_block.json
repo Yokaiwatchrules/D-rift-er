@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "drifter:block/tung_block",
+    "particle": "drifter:block/tung_block"
+  },
+  "render_type": "solid"
+}

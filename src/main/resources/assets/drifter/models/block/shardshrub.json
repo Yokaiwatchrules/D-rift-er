@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "drifter:block/dead_bush_future",
+    "particle": "drifter:block/dead_bush_future"
+  },
+  "render_type": "cutout"
+}

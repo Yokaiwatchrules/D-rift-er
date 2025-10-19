@@ -1,0 +1,48 @@
+{
+  "_fv": 60,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:SaxumStone"
+      },
+      {
+        "value": "CUSTOM:SaxumStone"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:SaxumStone"
+      },
+      {
+        "value": "CUSTOM:SaxumStone"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:SaxumBricks"
+    },
+    "name": "sax_1",
+    "namespace": "mod"
+  }
+}

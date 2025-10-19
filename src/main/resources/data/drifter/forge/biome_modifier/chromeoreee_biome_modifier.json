@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#drifter:rift",
+  "features": "drifter:chromeoreee",
+  "step": "underground_ores"
+}

@@ -1,0 +1,48 @@
+{
+  "_fv": 60,
+  "_type": "fluid",
+  "definition": {
+    "name": "Cyroflux",
+    "bucketName": "Bucket Of Cyroflux ",
+    "textureStill": "cyroflux",
+    "textureFlowing": "cnyrofluxx",
+    "tintType": "No tint",
+    "canMultiply": true,
+    "flowRate": 10,
+    "levelDecrease": 1,
+    "slopeFindDistance": 4,
+    "spawnParticles": true,
+    "dripParticle": {
+      "value": "WATER_DROP"
+    },
+    "flowStrength": 1.0,
+    "luminosity": 0,
+    "density": 1000,
+    "viscosity": 1000,
+    "temperature": 300,
+    "type": "WATER",
+    "generateBucket": true,
+    "textureBucket": "cyro_bucket",
+    "creativeTab": {
+      "value": "MATERIALS"
+    },
+    "emptySound": {
+      "value": "item.bucket.empty"
+    },
+    "rarity": "UNCOMMON",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "resistance": 100.0,
+    "luminance": 4,
+    "lightOpacity": 1,
+    "emissiveRendering": false,
+    "tickRate": 0,
+    "flammability": 0,
+    "fireSpreadSpeed": 0,
+    "colorOnMap": "DEFAULT",
+    "onEntityCollides": {
+      "name": "CyrofluxMobplayerCollidesBlock"
+    }
+  }
+}

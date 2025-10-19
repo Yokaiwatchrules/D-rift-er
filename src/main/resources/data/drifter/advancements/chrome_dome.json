@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:chrome_ingot"
+    },
+    "title": {
+      "translate": "advancements.chrome_dome.title"
+    },
+    "description": {
+      "translate": "advancements.chrome_dome.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "chrome_dome_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:chrome_ingot"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "recipes": [
+      "drifter:chrome_ore_block_recipe",
+      "drifter:chrome_block_ore_recipe",
+      "drifter:chrome_ore_smelting",
+      "drifter:chrome_pickaxe_recipe",
+      "drifter:chrome_axe_recipe",
+      "drifter:chrome_sword_recipe",
+      "drifter:chrome_shovel_recipe",
+      "drifter:chrome_hoe_recipe",
+      "drifter:chrome_armor_helmet_recipe",
+      "drifter:chrome_armor_chestplate_recipe",
+      "drifter:chrome_armor_leggings_recipe",
+      "drifter:chrome_armor_boots_recipe",
+      "drifter:chrrom",
+      "drifter:chromshell",
+      "drifter:chrombul",
+      "drifter:chrom"
+    ]
+  },
+  "parent": "drifter:putting_the_w_in_tungsten"
+}

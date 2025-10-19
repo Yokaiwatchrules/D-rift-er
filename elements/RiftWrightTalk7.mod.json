@@ -1,0 +1,87 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_box_1.png",
+          "use1Xscale": false,
+          "x": 28,
+          "y": -60
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Rightwright3drender"
+          },
+          "scale": 80,
+          "rotationX": 45,
+          "followMouseMovement": false,
+          "x": 366,
+          "y": 214
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_riftwright",
+          "text": {
+            "fixedValue": "Riftwright"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 47,
+          "y": 128
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hrrrm_not_every_day_someone_stu",
+          "text": {
+            "fixedValue": "You get that green shard from structures In the Rift."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 152
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next",
+          "image": "tinker_next.png",
+          "hoveredImage": "tinker_next_hover.png",
+          "onClick": {
+            "name": "Out"
+          },
+          "x": 132,
+          "y": 116
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

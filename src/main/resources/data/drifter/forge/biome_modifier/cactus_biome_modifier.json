@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "drifter:glass_wastes",
+  "features": "drifter:cactus",
+  "step": "surface_structures"
+}

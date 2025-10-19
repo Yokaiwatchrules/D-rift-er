@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "drifter:block/arbor_leaves",
+    "particle": "drifter:block/arbor_leaves"
+  }
+}

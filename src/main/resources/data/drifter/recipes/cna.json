@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shards"
+    },
+    "b": {
+      "item": "drifter:prism_dust"
+    },
+    "c": {
+      "item": "drifter:shatter_smithing_template"
+    }
+  },
+  "result": {
+    "item": "drifter:glass_cannon",
+    "count": 1
+  }
+}

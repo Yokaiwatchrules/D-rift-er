@@ -1,0 +1,7 @@
+{
+  "parent": "drifter:custom/arm_sshie",
+  "textures": {
+    "0": "drifter:block/thingg",
+    "particle": "drifter:item/petra_arro"
+  }
+}

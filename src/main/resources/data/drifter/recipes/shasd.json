@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    " db",
+    "d a"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shard"
+    },
+    "b": {
+      "item": "drifter:prism_dust"
+    },
+    "c": {
+      "item": "drifter:shatter_shards"
+    },
+    "d": {
+      "item": "drifter:shatter_bone"
+    }
+  },
+  "result": {
+    "item": "drifter:crystaff_spear",
+    "count": 1
+  }
+}

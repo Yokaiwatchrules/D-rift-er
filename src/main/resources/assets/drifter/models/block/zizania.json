@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/lutum",
+    "up": "drifter:block/lutum_top",
+    "north": "drifter:block/lutum_side",
+    "east": "drifter:block/lutum_side",
+    "south": "drifter:block/lutum_side",
+    "west": "drifter:block/lutum_side",
+    "particle": "drifter:block/lutum"
+  },
+  "render_type": "solid"
+}

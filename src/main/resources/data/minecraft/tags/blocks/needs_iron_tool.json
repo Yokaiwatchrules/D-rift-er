@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:block_of_shatter_shard",
+    "drifter:mirror_stone",
+    "drifter:tungsten_ore"
+  ]
+}

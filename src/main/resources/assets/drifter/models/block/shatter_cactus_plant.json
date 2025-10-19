@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "drifter:block/cactus_png",
+    "particle": "drifter:block/cactus_png"
+  },
+  "render_type": "cutout"
+}

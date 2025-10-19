@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "ab ",
+    "aa "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:tungsten_ingot"
+    },
+    "b": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "result": {
+    "item": "drifter:tungstein",
+    "count": 1
+  }
+}

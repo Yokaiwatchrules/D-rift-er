@@ -1,0 +1,7 @@
+{
+  "parent": "drifter:custom/latinn",
+  "textures": {
+    "0": "drifter:block/latititn",
+    "particle": "drifter:item/cyro_bucket"
+  }
+}

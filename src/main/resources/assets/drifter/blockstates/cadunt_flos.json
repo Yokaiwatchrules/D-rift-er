@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "drifter:block/cadunt_flos"
+    },
+    "half=lower": {
+      "model": "drifter:block/cadunt_flos_bottom"
+    }
+  }
+}

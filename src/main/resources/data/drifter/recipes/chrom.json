@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "ab ",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:chrome_ingot"
+    },
+    "b": {
+      "item": "minecraft:gunpowder"
+    },
+    "c": {
+      "item": "drifter:chromite"
+    }
+  },
+  "result": {
+    "item": "drifter:chromeant",
+    "count": 1
+  }
+}

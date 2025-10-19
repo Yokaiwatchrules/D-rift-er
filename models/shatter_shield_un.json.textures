@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "shatter_shield"
+      },
+      "name": "default"
+    }
+  }
+}

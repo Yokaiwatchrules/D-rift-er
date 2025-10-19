@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:latine_ingot"
+    },
+    "b": {
+      "item": "drifter:latine_smithing_template"
+    },
+    "c": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "drifter:spear_javelante",
+    "count": 1
+  }
+}

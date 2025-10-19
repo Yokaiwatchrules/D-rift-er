@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/mirror_stone",
+    "up": "drifter:block/mirror_stone",
+    "north": "drifter:block/mirror_stone",
+    "east": "drifter:block/mirror_stone",
+    "south": "drifter:block/mirror_stone",
+    "west": "drifter:block/mirror_stone",
+    "particle": "drifter:block/mirror_stone"
+  },
+  "render_type": "solid"
+}

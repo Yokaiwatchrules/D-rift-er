@@ -1,0 +1,7 @@
+{
+  "parent": "drifter:custom/chromeant",
+  "textures": {
+    "1": "drifter:block/chroment",
+    "particle": "drifter:item/cyro_bucket"
+  }
+}

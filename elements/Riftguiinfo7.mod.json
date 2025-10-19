@@ -1,0 +1,126 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_box_1.png",
+          "use1Xscale": false,
+          "x": 24,
+          "y": -62
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Rightwright3drender"
+          },
+          "scale": 80,
+          "rotationX": 45,
+          "followMouseMovement": false,
+          "x": 366,
+          "y": 214
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_riftwright",
+          "text": {
+            "fixedValue": "Riftwright"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 127
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hrrrm_not_every_day_someone_stu",
+          "text": {
+            "fixedValue": "Frei Dust is Dropped from The Freita! Its found in every-"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 154
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next",
+          "image": "tinker_next.png",
+          "hoveredImage": "tinker_next_hover.png",
+          "onClick": {
+            "name": "Out"
+          },
+          "x": 132,
+          "y": 116
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_you_can_craft_it_from_shatter_fr",
+          "text": {
+            "fixedValue": "Biome In the rift."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 163
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "freitas.png",
+          "use1Xscale": true,
+          "x": -3,
+          "y": 1
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_target",
+          "text": {
+            "fixedValue": "Target!"
+          },
+          "color": {
+            "value": -16738048,
+            "falpha": 0.0
+          },
+          "x": 60,
+          "y": 91
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 18,
+      "snapOnGrid": true
+    }
+  }
+}

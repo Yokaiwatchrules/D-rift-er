@@ -1,0 +1,9 @@
+{
+  "parent": "drifter:custom/bawl",
+  "textures": {
+    "all": "drifter:block/bawl",
+    "particle": "drifter:block/bawl",
+    "0": "drifter:block/bawl"
+  },
+  "render_type": "translucent"
+}

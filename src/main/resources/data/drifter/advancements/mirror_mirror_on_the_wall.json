@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:mirror_core"
+    },
+    "title": {
+      "translate": "advancements.mirror_mirror_on_the_wall.title"
+    },
+    "description": {
+      "translate": "advancements.mirror_mirror_on_the_wall.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "mirror_mirror_on_the_wall_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:mirror_core"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "drifter:one_down_73_to_go"
+}

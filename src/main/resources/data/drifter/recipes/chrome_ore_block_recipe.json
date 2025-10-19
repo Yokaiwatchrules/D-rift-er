@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:chrome_ingot"
+    }
+  },
+  "result": {
+    "item": "drifter:chrome_block",
+    "count": 1
+  }
+}

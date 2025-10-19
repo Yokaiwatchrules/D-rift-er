@@ -1,0 +1,7 @@
+{
+  "parent": "drifter:custom/shatter_shield_block",
+  "textures": {
+    "0": "drifter:block/shatter_shield",
+    "particle": "drifter:item/temp_glass"
+  }
+}

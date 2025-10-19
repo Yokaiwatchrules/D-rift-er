@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:saxum_brick_slab",
+    "drifter:arbor_slab",
+    "drifter:saxum_stone_slab",
+    "drifter:cut_shatter_sandstone_slab",
+    "drifter:smooth_shatter_sandstone_slab",
+    "drifter:shatter_sandstone_slab"
+  ]
+}

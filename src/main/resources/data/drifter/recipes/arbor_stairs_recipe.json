@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_stairs",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:arbor_planks"
+    }
+  },
+  "result": {
+    "item": "drifter:arbor_stairs",
+    "count": 4
+  }
+}

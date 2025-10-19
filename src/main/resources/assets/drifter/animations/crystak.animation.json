@@ -1,0 +1,61 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"ground": {
+			"loop": true,
+			"animation_length": 7.5,
+			"bones": {
+				"group3": {
+					"scale": {
+						"0.0": {
+							"post": [1, 0, 1],
+							"lerp_mode": "catmullrom"
+						},
+						"0.125": {
+							"post": [1.8, 1.8, 1.8],
+							"lerp_mode": "catmullrom"
+						},
+						"0.2083": {
+							"post": [2.2, 2.2, 2.2],
+							"lerp_mode": "catmullrom"
+						},
+						"0.3333": {
+							"post": [1.8, 1.8, 1.8],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		},
+		"sky": {
+			"loop": true,
+			"bones": {
+				"group3": {
+					"rotation": {
+						"vector": [0, "math.cos(query.life_time * -360.0) * 180", 180]
+					},
+					"position": {
+						"vector": [0, 14, 0]
+					}
+				}
+			}
+		},
+		"sky2": {
+			"loop": true,
+			"bones": {
+				"group3": {
+					"rotation": {
+						"vector": [0, "math.cos(query.life_time * -360.0) * 180", 180]
+					},
+					"position": {
+						"vector": [0, 21, 0]
+					},
+					"scale": {
+						"vector": [1, 1.5, 1]
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

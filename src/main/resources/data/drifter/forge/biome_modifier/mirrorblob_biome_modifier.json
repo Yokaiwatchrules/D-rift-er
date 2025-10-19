@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "drifter:glass_wastes",
+  "features": "drifter:mirrorblob",
+  "step": "underground_structures"
+}

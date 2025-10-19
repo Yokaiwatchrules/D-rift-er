@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:saxum_brick_wall",
+    "drifter:smooth_shatter_sandstone_wall",
+    "drifter:shatter_sandstone_fence"
+  ]
+}

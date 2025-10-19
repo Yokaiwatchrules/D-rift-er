@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "drifter:arbor_wood"
+    }
+  ],
+  "result": {
+    "item": "drifter:arbor_planks",
+    "count": 4
+  }
+}

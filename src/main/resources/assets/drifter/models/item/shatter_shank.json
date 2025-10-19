@@ -1,0 +1,18 @@
+{
+  "parent": "item/handheld",
+  "display": {
+    "thirdperson_righthand": {
+        "rotation": [ 0, -90, -132 ],
+        "translation": [ 0, -8, 2.1 ],
+        "scale": [ 1, 1, 1 ]
+    },
+    "thirdperson_lefthand": {
+        "rotation": [ 0, 90, 132 ],
+        "translation": [ 0, -8, 2.1 ],
+        "scale": [ 1, 1, 1 ]
+    }
+     },
+     "textures": {
+          "layer0": "drifter:item/tin_dag"
+      }
+        }

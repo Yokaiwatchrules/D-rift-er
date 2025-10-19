@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "drifter:blocks/tall_nescio_grass",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "drifter:tall_nescio_grass",
+          "conditions": [
+            {
+              "block": "drifter:tall_nescio_grass",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

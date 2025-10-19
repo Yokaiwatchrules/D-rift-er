@@ -1,0 +1,303 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 20,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "rift_item_gui.png",
+          "use1Xscale": false,
+          "x": 127,
+          "y": 53
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "irons.png",
+          "use1Xscale": false,
+          "x": 150,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_5x",
+          "text": {
+            "fixedValue": "5X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 141,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_10x",
+          "text": {
+            "fixedValue": "10X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 168,
+          "y": 62
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "redstone_dius.png",
+          "use1Xscale": false,
+          "x": 177,
+          "y": 62
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "pearl.png",
+          "use1Xscale": false,
+          "x": 204,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_1x",
+          "text": {
+            "fixedValue": "1X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 195,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_1x1",
+          "text": {
+            "fixedValue": "1X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 222,
+          "y": 62
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 0,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "iron_icon.png",
+          "use1Xscale": false,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 1,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "dust_icon.png",
+          "use1Xscale": false,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 2,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "pearl_icon.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 3,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 222,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "rift_iocn.png",
+          "use1Xscale": false,
+          "x": 222,
+          "y": 89
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_make_drifter",
+          "text": "Make Drifter",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "RiftguiRightClicked"
+          },
+          "width": 87,
+          "height": 20,
+          "x": 141,
+          "y": 107
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_rift_shard",
+          "image": "rift_shard.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Rift67to67hhahah"
+          },
+          "x": 231,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_click_unknown_items_to_see_where",
+          "text": {
+            "fixedValue": "Click New Items for more info."
+          },
+          "color": {
+            "value": -16777216,
+            "falpha": 0.0
+          },
+          "x": 136,
+          "y": 216
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next1",
+          "image": "tinker_next.png",
+          "hoveredImage": "tinker_next_hover.png",
+          "onClick": {
+            "name": "ToMirrordrift"
+          },
+          "x": 235,
+          "y": 27
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "board_box.png",
+          "use1Xscale": false,
+          "x": 260,
+          "y": 85
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 4,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 264,
+          "y": 89
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 14,
+      "sy": 18,
+      "ox": 12,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

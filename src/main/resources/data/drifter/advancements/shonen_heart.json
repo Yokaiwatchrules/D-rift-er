@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:basic_drifter_board"
+    },
+    "title": {
+      "translate": "advancements.shonen_heart.title"
+    },
+    "description": {
+      "translate": "advancements.shonen_heart.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "shonen_heart_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:basic_drifter_board"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "drifter:home_sweet_home"
+}

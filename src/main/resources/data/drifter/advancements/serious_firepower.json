@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:tungstein"
+    },
+    "title": {
+      "translate": "advancements.serious_firepower.title"
+    },
+    "description": {
+      "translate": "advancements.serious_firepower.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "serious_firepower_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:glass_cannon"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "serious_firepower_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:tungstein"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "drifter:to_you_in_2000_years"
+}

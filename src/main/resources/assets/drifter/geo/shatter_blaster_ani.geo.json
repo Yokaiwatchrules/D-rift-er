@@ -1,0 +1,56 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.shatter_blaster_ani",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [8, 0, -8],
+					"cubes": [
+						{"origin": [-9, 0, -8], "size": [16, 11, 16], "uv": [64, 96]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone",
+					"pivot": [0, 13, -1],
+					"cubes": [
+						{"origin": [-9, 13, -8], "size": [16, 16, 16], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "boom1",
+					"parent": "bone2",
+					"pivot": [0, 31, -1],
+					"cubes": [
+						{"origin": [-17, 29, -16], "size": [32, 0, 32], "uv": [-32, 96]}
+					]
+				},
+				{
+					"name": "boom2",
+					"parent": "bone2",
+					"pivot": [0, 32, -1],
+					"cubes": [
+						{"origin": [-17, 30, -16], "size": [32, 0, 32], "uv": [32, 0]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone",
+					"pivot": [0, 13, -1],
+					"cubes": [
+						{"origin": [-8, 11, -7], "size": [14, 4, 14], "uv": [0, 59]}
+					]
+				}
+			]
+		}
+	]
+}

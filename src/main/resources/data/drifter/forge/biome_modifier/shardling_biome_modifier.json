@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "drifter:glass_wastes",
+  "spawners": {
+    "type": "drifter:shardling",
+    "weight": 35,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

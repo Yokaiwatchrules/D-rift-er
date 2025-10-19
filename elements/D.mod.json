@@ -1,0 +1,15 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "D",
+    "keyBindingName": "D",
+    "keyBindingCategoryKey": "movement",
+    "onKeyPressed": {
+      "name": "DOnKeyPressed"
+    },
+    "onKeyReleased": {
+      "name": "DOnKeyReleased"
+    }
+  }
+}

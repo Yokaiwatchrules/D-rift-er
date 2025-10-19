@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:tungsten_ingot"
+    },
+    "title": {
+      "translate": "advancements.putting_the_w_in_tungsten.title"
+    },
+    "description": {
+      "translate": "advancements.putting_the_w_in_tungsten.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "putting_the_w_in_tungsten_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:tungsten_ingot"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "recipes": [
+      "drifter:tut",
+      "drifter:tungsten_pickaxe_recipe",
+      "drifter:tungsten_axe_recipe",
+      "drifter:tungsten_sword_recipe",
+      "drifter:tungsten_shovel_recipe",
+      "drifter:tungsten_hoe_recipe",
+      "drifter:tung",
+      "drifter:tungsd",
+      "drifter:tung_1",
+      "drifter:tung_2",
+      "drifter:tung_3",
+      "drifter:tung_4",
+      "drifter:tungblox",
+      "drifter:tunshell",
+      "drifter:tunbull",
+      "drifter:tungbomrecipe"
+    ]
+  },
+  "parent": "drifter:to_you_in_2000_years"
+}

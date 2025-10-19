@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_stairs",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:cut_shatter_sandstone"
+    }
+  },
+  "result": {
+    "item": "drifter:cut_shatter_sandstone_slab",
+    "count": 6
+  }
+}

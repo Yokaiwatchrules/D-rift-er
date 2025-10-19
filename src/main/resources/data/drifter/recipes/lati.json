@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bc ",
+    "a  "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:latine_ingot"
+    },
+    "b": {
+      "item": "drifter:frei_dust"
+    },
+    "c": {
+      "item": "drifter:latine_smithing_template"
+    }
+  },
+  "result": {
+    "item": "drifter:latinerra",
+    "count": 1
+  }
+}

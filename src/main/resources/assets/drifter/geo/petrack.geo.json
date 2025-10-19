@@ -1,0 +1,71 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.Petrack",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "hole",
+					"pivot": [0, 31, 0]
+				},
+				{
+					"name": "bod",
+					"parent": "hole",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-6.5, 24, -6], "size": [13, 12, 12], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "dome",
+					"parent": "bod",
+					"pivot": [0, 36, 0],
+					"cubes": [
+						{"origin": [-4, 36, -4], "size": [8, 8, 8], "uv": [32, 79]}
+					]
+				},
+				{
+					"name": "left_arm",
+					"parent": "bod",
+					"pivot": [-7, 34, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [-11.5, 4, -3], "size": [5, 32, 6], "uv": [0, 41]}
+					]
+				},
+				{
+					"name": "right_arm",
+					"parent": "bod",
+					"pivot": [7, 34, 0],
+					"cubes": [
+						{"origin": [6.5, 4, -3], "size": [5, 32, 6], "uv": [0, 41]}
+					]
+				},
+				{
+					"name": "left_leg",
+					"parent": "hole",
+					"pivot": [5, 23, 0],
+					"cubes": [
+						{"origin": [1, 0, -3], "size": [5, 24, 5], "uv": [22, 41]}
+					]
+				},
+				{
+					"name": "right_leg",
+					"parent": "hole",
+					"pivot": [-4, 24, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [-6, 0, -3], "size": [5, 24, 5], "uv": [22, 41]}
+					]
+				}
+			]
+		}
+	]
+}

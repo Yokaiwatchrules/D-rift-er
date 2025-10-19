@@ -1,0 +1,268 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 20,
+    "renderBgLayer": false,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "rift_item_gui.png",
+          "use1Xscale": false,
+          "x": 127,
+          "y": 53
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_5x",
+          "text": {
+            "fixedValue": "5X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 141,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_10x",
+          "text": {
+            "fixedValue": "10X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 168,
+          "y": 62
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "gunpo.png",
+          "use1Xscale": false,
+          "x": 177,
+          "y": 62
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "irons.png",
+          "use1Xscale": false,
+          "x": 204,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_1x",
+          "text": {
+            "fixedValue": "5X"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 195,
+          "y": 62
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 0,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "tung_ico.png",
+          "use1Xscale": false,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 1,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "gun_ico.png",
+          "use1Xscale": false,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 2,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "iron_icon.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_make_drifter",
+          "text": "Make Firearm?",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Fireaarm1"
+          },
+          "width": 87,
+          "height": 20,
+          "x": 141,
+          "y": 107
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next",
+          "image": "tinker_recipe.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Rift5to6"
+          },
+          "x": 127,
+          "y": 28
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_firearms",
+          "text": {
+            "fixedValue": "Drifters"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 135,
+          "y": 41
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "board_box.png",
+          "use1Xscale": false,
+          "x": 252,
+          "y": 85
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 3,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": false,
+          "x": 256,
+          "y": 89
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next1",
+          "image": "tinker_next.png",
+          "hoveredImage": "tinker_next_hover.png",
+          "onClick": {
+            "name": "Tofire2"
+          },
+          "x": 243,
+          "y": 29
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_ans_big_tinker",
+          "image": "tung.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Infogui"
+          },
+          "x": 147,
+          "y": 64
+        }
+      }
+    ],
+    "onClosed": {
+      "name": "Riftwrightfirearm1ThisGUIIsClosed"
+    },
+    "gridSettings": {
+      "sx": 8,
+      "sy": 14,
+      "ox": 12,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:shatter_sand",
+    "drifter:shatter_cactus_plant",
+    "drifter:shardbloom_cactus",
+    "drifter:shatter_sandstone_planks",
+    "drifter:raw_tungsten",
+    "drifter:prism_dust",
+    "drifter:shatter_bone"
+  ]
+}

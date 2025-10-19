@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:tungsten_bomb",
+    "drifter:saxum_brick_wall",
+    "drifter:saxum_brick_stairs",
+    "drifter:saxum_brick_slab",
+    "drifter:saxum_bricks",
+    "drifter:saxum_stone_stairss",
+    "drifter:saxum_stone_slab",
+    "drifter:saxum_stone"
+  ]
+}

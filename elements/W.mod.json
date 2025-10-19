@@ -1,0 +1,15 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "W",
+    "keyBindingName": "Move",
+    "keyBindingCategoryKey": "gameplay",
+    "onKeyPressed": {
+      "name": "WOnKeyPressed"
+    },
+    "onKeyReleased": {
+      "name": "WOnKeyReleased"
+    }
+  }
+}

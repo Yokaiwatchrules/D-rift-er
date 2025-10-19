@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:shatter_smithing_template",
+    "drifter:chrome_ingot",
+    "drifter:chrome_bullet",
+    "drifter:chrome_shell",
+    "drifter:sigil_of_shatter",
+    "drifter:sigil_of_reflection",
+    "drifter:shatter_shards",
+    "drifter:rift_shard"
+  ]
+}

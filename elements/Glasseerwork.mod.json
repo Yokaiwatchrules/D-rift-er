@@ -1,0 +1,103 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 50,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "ccryss.png",
+          "use1Xscale": false,
+          "x": 76,
+          "y": 37
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Glasseer3drender"
+          },
+          "scale": 40,
+          "rotationX": -45,
+          "followMouseMovement": false,
+          "x": 113,
+          "y": 173
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 0,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 237,
+          "y": 73
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 1,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": true,
+          "x": 295,
+          "y": 73
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_proc_glasseertext",
+          "text": {
+            "fixedValue": "",
+            "name": "Glasseertext"
+          },
+          "color": {
+            "value": -16751002,
+            "falpha": 0.0
+          },
+          "x": 84,
+          "y": 43
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_bsus",
+          "image": "ssdbuton.png",
+          "hoveredImage": "bsus.png",
+          "onClick": {
+            "name": "Glassserbutton"
+          },
+          "x": 235,
+          "y": 97
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "drifter:block/cut_shatter_sandstone_slab"
+    },
+    "type=top": {
+      "model": "drifter:block/cut_shatter_sandstone_slab_top"
+    },
+    "type=double": {
+      "model": "drifter:block/cut_shatter_sandstone_slab_full"
+    }
+  }
+}

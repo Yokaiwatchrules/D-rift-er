@@ -1,0 +1,260 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 1,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 20,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "rift_item_gui.png",
+          "use1Xscale": false,
+          "x": 127,
+          "y": 53
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_5x",
+          "text": {
+            "fixedValue": "5X"
+          },
+          "color": {
+            "value": -16768221,
+            "falpha": 0.0
+          },
+          "x": 141,
+          "y": 62
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_10x",
+          "text": {
+            "fixedValue": "10X"
+          },
+          "color": {
+            "value": -16764109,
+            "falpha": 0.0
+          },
+          "x": 159,
+          "y": 64
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_1x",
+          "text": {
+            "fixedValue": "8X"
+          },
+          "color": {
+            "value": -16764109,
+            "falpha": 0.0
+          },
+          "x": 195,
+          "y": 62
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 0,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": false,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "glas_icon.png",
+          "use1Xscale": false,
+          "x": 141,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 1,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": false,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "prism_icon.png",
+          "use1Xscale": false,
+          "x": 168,
+          "y": 89
+        }
+      },
+      {
+        "type": "inputslot",
+        "data": {
+          "inputLimit": {
+            "value": ""
+          },
+          "disablePlacement": {
+            "fixedValue": false
+          },
+          "id": 2,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": false,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "bone_icon.png",
+          "use1Xscale": false,
+          "x": 195,
+          "y": 89
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_make_drifter",
+          "text": "Make Firearm?",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Fireaarm3"
+          },
+          "width": 87,
+          "height": 20,
+          "x": 141,
+          "y": 107
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_next",
+          "image": "tinker_recipe.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Rift5to6"
+          },
+          "x": 145,
+          "y": 28
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_firearms",
+          "text": {
+            "fixedValue": "Drifters"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 153,
+          "y": 41
+        }
+      },
+      {
+        "type": "image",
+        "data": {
+          "image": "board_box.png",
+          "use1Xscale": false,
+          "x": 252,
+          "y": 85
+        }
+      },
+      {
+        "type": "outputslot",
+        "data": {
+          "id": 3,
+          "disablePickup": {
+            "fixedValue": false
+          },
+          "dropItemsWhenNotBound": false,
+          "x": 256,
+          "y": 89
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_prism_dust",
+          "image": "prism_dust.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Fire3point2"
+          },
+          "x": 171,
+          "y": 64
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_bone_shatter",
+          "image": "bone_shatter.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Fire3point3"
+          },
+          "x": 195,
+          "y": 64
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_glass_sh1",
+          "image": "glass_sh.png",
+          "hoveredImage": "",
+          "onClick": {
+            "name": "Fire3point1"
+          },
+          "x": 142,
+          "y": 64
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 8,
+      "sy": 14,
+      "ox": 12,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

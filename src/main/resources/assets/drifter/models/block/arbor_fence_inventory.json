@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "drifter:block/arbor_planks",
+    "particle": "drifter:block/arbor_planks"
+  },
+  "render_type": "solid"
+}

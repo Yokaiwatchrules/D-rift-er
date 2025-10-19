@@ -1,0 +1,9 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "bottom": "drifter:block/saxum_brick",
+    "top": "drifter:block/saxum_brick",
+    "side": "drifter:block/saxum_brick"
+  },
+  "render_type": "solid"
+}

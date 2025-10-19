@@ -1,0 +1,6 @@
+{
+  "parent": "drifter:displaysettings/shatter_blaster_ani",
+  "textures": {
+    "layer0": "drifter:item/shatter_blaster"
+  }
+}

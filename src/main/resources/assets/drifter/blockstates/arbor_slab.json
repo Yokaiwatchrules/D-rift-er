@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "drifter:block/arbor_slab"
+    },
+    "type=top": {
+      "model": "drifter:block/arbor_slab_top"
+    },
+    "type=double": {
+      "model": "drifter:block/arbor_slab_full"
+    }
+  }
+}

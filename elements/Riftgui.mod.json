@@ -1,0 +1,103 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_gui.png",
+          "use1Xscale": false,
+          "x": 87,
+          "y": 71
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_once_you_go_in_the_rift_behind",
+          "text": {
+            "fixedValue": "Once you go in, the rift behind you will close."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 105,
+          "y": 80
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_are_you_prepared",
+          "text": {
+            "fixedValue": "Are you prepared?"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 177,
+          "y": 98
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_no_im_not",
+          "text": "No Im Not.",
+          "isUndecorated": false,
+          "width": 77,
+          "height": 20,
+          "x": 267,
+          "y": 107
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_yes_i_am",
+          "text": "Yes I Am.",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "RiftYes"
+          },
+          "width": 71,
+          "height": 20,
+          "x": 105,
+          "y": 107
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_youll_need_to_find_another_rift",
+          "text": {
+            "fixedValue": "You’ll need to find another rift to return home."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 105,
+          "y": 89
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

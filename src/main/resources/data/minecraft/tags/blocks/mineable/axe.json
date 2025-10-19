@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:stripped_arborwood",
+    "drifter:stripped_arbor_log",
+    "drifter:arbor_planks",
+    "drifter:arbor_log",
+    "drifter:arbor_wood"
+  ]
+}

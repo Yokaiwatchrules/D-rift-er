@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:tall_nescio_grass"
+    },
+    "title": {
+      "translate": "advancements.i_forgor.title"
+    },
+    "description": {
+      "translate": "advancements.i_forgor.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "i_forgor_0": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "drifter:forgotten_plains"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "drifter:to_you_in_2000_years"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "drifter:block/arbor_log_top",
+    "up": "drifter:block/arbor_log_top",
+    "north": "drifter:block/arbor_log_side",
+    "east": "drifter:block/arbor_log_side",
+    "south": "drifter:block/arbor_log_side",
+    "west": "drifter:block/arbor_log_side",
+    "particle": "drifter:block/arbor_log_top"
+  },
+  "render_type": "solid"
+}

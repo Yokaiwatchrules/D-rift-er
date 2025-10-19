@@ -1,0 +1,41 @@
+{
+  "_fv": 60,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Its Latime!",
+    "achievementDescription": "Get a Latine Ingot",
+    "achievementIcon": {
+      "value": "CUSTOM:LatineIngot"
+    },
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [
+      "Eed",
+      "Latine2",
+      "Latine1",
+      "Latine3",
+      "Latine4",
+      "Latine5",
+      "Latine6",
+      "Latine7",
+      "Latine8",
+      "Latine9",
+      "Latine10",
+      "Latine11",
+      "Latine12",
+      "Latine13",
+      "Lati"
+    ],
+    "rewardFunction": "No function",
+    "rewardXP": 0,
+    "achievementType": "task",
+    "parent": {
+      "value": "CUSTOM:IForgor"
+    },
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"item_in_inventory\"><value name=\"amount_l\"><block type=\"math_number\"><field name=\"NUM\">1</field></block></value><value name=\"amount_h\"><block type=\"math_number\"><field name=\"NUM\">64</field></block></value><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:LatineIngot</field></block></value></block></next></block></xml>"
+  }
+}

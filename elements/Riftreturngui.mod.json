@@ -1,0 +1,73 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 166,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_gui.png",
+          "use1Xscale": false,
+          "x": 87,
+          "y": 71
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_once_you_go_in_the_rift_behind",
+          "text": {
+            "fixedValue": "Do you want to go back home?"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 150,
+          "y": 80
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_no_im_not",
+          "text": "No I Don't",
+          "isUndecorated": false,
+          "width": 77,
+          "height": 20,
+          "x": 267,
+          "y": 107
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_yes_i_am",
+          "text": "Yes I Do.",
+          "isUndecorated": false,
+          "onClick": {
+            "name": "Returnguiyes"
+          },
+          "width": 71,
+          "height": 20,
+          "x": 105,
+          "y": 107
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": true
+    }
+  }
+}

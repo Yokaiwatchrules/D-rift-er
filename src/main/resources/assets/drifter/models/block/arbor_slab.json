@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "drifter:block/arbor_planks",
+    "top": "drifter:block/arbor_planks",
+    "side": "drifter:block/arbor_planks"
+  },
+  "render_type": "solid"
+}

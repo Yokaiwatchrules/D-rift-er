@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "drifter:block/saxum_brick",
+    "particle": "drifter:block/saxum_brick"
+  },
+  "render_type": "solid"
+}

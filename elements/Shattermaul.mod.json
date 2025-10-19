@@ -1,0 +1,40 @@
+{
+  "_fv": 60,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Axe",
+    "renderType": 0,
+    "blockingRenderType": 0,
+    "texture": "mirror_ax",
+    "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
+    "name": "§3Shattermaul",
+    "specialInformation": {
+      "fixedValue": []
+    },
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "harvestLevel": 1,
+    "efficiency": 20.0,
+    "attackSpeed": 0.75,
+    "enchantability": 2,
+    "damageVsEntity": 13.5,
+    "usageCount": 350,
+    "blocksAffected": [],
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      {
+        "value": "CUSTOM:ShatterShards"
+      }
+    ],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onRightClickedInAir": {
+      "name": "ShattermaulRightclicked"
+    }
+  }
+}

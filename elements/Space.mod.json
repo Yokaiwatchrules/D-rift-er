@@ -1,0 +1,15 @@
+{
+  "_fv": 60,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "SPACE",
+    "keyBindingName": "Move",
+    "keyBindingCategoryKey": "gameplay",
+    "onKeyPressed": {
+      "name": "SpaceOnKeyPressed"
+    },
+    "onKeyReleased": {
+      "name": "SpaceOnKeyReleased"
+    }
+  }
+}

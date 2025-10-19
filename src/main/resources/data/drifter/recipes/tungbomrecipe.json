@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bab",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:frei_dust"
+    },
+    "b": {
+      "item": "drifter:tungsten_ingot"
+    }
+  },
+  "result": {
+    "item": "drifter:tungstenbombs",
+    "count": 1
+  }
+}

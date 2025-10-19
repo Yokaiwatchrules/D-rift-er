@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#drifter:rift",
+  "features": "drifter:tungsten_ore_spawn",
+  "step": "underground_ores"
+}

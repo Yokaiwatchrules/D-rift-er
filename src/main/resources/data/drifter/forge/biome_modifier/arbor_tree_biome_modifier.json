@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "drifter:forgotten_plains",
+  "features": "drifter:arbor_tree",
+  "step": "surface_structures"
+}

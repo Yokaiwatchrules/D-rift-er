@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "drifter:block/saxum",
+    "top": "drifter:block/saxum",
+    "side": "drifter:block/saxum"
+  },
+  "render_type": "solid"
+}

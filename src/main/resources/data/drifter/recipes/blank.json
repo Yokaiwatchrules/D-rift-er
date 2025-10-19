@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shard"
+    },
+    "b": {
+      "item": "drifter:shatter_shards"
+    }
+  },
+  "result": {
+    "item": "drifter:blank_mirror_sigil",
+    "count": 2
+  }
+}

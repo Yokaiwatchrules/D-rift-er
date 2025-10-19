@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    " cb",
+    "c a"
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:shatter_shard"
+    },
+    "b": {
+      "item": "drifter:shatter_shards"
+    },
+    "c": {
+      "item": "drifter:shatter_bone"
+    }
+  },
+  "result": {
+    "item": "drifter:shattermaul",
+    "count": 1
+  }
+}

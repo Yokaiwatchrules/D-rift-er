@@ -1,0 +1,42 @@
+{
+  "_fv": 60,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Putting The W In Tungsten",
+    "achievementDescription": "Get A Tungsten Ingot",
+    "achievementIcon": {
+      "value": "CUSTOM:TungstenIngot"
+    },
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [
+      "Tut",
+      "TungstenPickaxeRecipe",
+      "TungstenAxeRecipe",
+      "TungstenSwordRecipe",
+      "TungstenShovelRecipe",
+      "TungstenHoeRecipe",
+      "Tung",
+      "Tungsd",
+      "Tung1",
+      "Tung2",
+      "Tung3",
+      "Tung4",
+      "Tungblox",
+      "Tunshell",
+      "Tunbull",
+      "Tungbomrecipe"
+    ],
+    "rewardFunction": "No function",
+    "rewardXP": 0,
+    "achievementType": "task",
+    "parent": {
+      "value": "CUSTOM:ToYouIn2000Years"
+    },
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"40\" y=\"80\"><next><block type=\"item_in_inventory\"><value name=\"amount_l\"><block type=\"math_number\"><field name=\"NUM\">1</field></block></value><value name=\"amount_h\"><block type=\"math_number\"><field name=\"NUM\">64</field></block></value><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:TungstenIngot</field></block></value></block></next></block></xml>"
+  }
+}

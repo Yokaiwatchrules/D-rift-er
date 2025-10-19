@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "drifter:mirror_temple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 7,
+    "salt": 685774122
+  }
+}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.mirror_board.new": {
+			"loop": true
+		},
+		"animation.model.new": {
+			"loop": true,
+			"bones": {
+				"right_wing": {
+					"rotation": {
+						"vector": [0, -90, 0]
+					}
+				},
+				"left_wwwing": {
+					"rotation": {
+						"vector": [0, 90, 0]
+					}
+				},
+				"circle": {
+					"rotation": {
+						"vector": ["math.sin(query.anim_time * 120) * 6", "query.anim_time * 135", "math.cos(query.anim_time * 100) * 4"]
+					},
+					"scale": {
+						"vector": [0.6, 0.6, 0.6]
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

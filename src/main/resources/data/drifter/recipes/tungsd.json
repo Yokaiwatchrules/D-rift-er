@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    " a ",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:tungsten_ingot"
+    },
+    "b": {
+      "item": "drifter:shatter_bone"
+    }
+  },
+  "result": {
+    "item": "drifter:tungsten_axeblade",
+    "count": 1
+  }
+}

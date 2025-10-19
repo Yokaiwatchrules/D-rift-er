@@ -1,0 +1,15 @@
+{
+  "parent": "drifter:custom/shatter_shield_un",
+  "textures": {
+    "0": "drifter:block/shatter_shield",
+    "particle": "drifter:item/temp_glass"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "drifter:item/shatter_shield_0"
+    }
+  ]
+}

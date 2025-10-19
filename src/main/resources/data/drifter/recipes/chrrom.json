@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "aaa",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "drifter:chrome_ingot"
+    },
+    "b": {
+      "item": "drifter:shatter_bone"
+    }
+  },
+  "result": {
+    "item": "drifter:chrome_rattle",
+    "count": 1
+  }
+}

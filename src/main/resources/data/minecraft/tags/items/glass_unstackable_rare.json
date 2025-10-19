@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:tungsten_sword",
+    "drifter:tungsten_axe",
+    "drifter:tungsten_hoe",
+    "drifter:magic_mirror",
+    "drifter:message_in_a_bottle",
+    "drifter:shattered_time"
+  ]
+}

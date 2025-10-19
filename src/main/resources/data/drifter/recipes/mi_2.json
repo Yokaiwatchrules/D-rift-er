@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "drifter:shatter_smithing_template"
+  },
+  "base": {
+    "item": "drifter:chrome_armor_chestplate"
+  },
+  "addition": {
+    "item": "drifter:shatter_shards"
+  },
+  "result": {
+    "item": "drifter:mirror_chestplate"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:tungsten_bomb",
+    "drifter:block_of_shatter_shard",
+    "drifter:saxum_brick_wall",
+    "drifter:saxum_brick_stairs",
+    "drifter:saxum_brick_slab",
+    "drifter:saxum_bricks",
+    "drifter:tungsten_block",
+    "drifter:mirror_stone",
+    "drifter:chrome_block",
+    "drifter:chrome_ore",
+    "drifter:tungsten_ore",
+    "drifter:saxum_stone_stairss",
+    "drifter:saxum_stone_slab",
+    "drifter:saxum_stone",
+    "drifter:cut_shatter_sandstone_slab",
+    "drifter:cut_shatter_sandstone",
+    "drifter:smooth_shatter_sandstone_wall",
+    "drifter:smooth_shatter_sandstone_slab",
+    "drifter:smooth_shatter_sandstone_stairs",
+    "drifter:smooth_shatter_sandstone",
+    "drifter:shatter_sandstone_fence",
+    "drifter:shatter_sandstone_slab",
+    "drifter:shatter_sandstone_stairs",
+    "drifter:shatter_sandstone_planks",
+    "drifter:drift_tiles"
+  ]
+}

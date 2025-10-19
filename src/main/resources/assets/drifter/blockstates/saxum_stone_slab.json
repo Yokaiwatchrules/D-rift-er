@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "drifter:block/saxum_stone_slab"
+    },
+    "type=top": {
+      "model": "drifter:block/saxum_stone_slab_top"
+    },
+    "type=double": {
+      "model": "drifter:block/saxum_stone_slab_full"
+    }
+  }
+}

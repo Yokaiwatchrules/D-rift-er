@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "drifter:tungsten_shell",
+    "drifter:tungsten_bullet",
+    "drifter:chromite",
+    "drifter:tungsten_ingot",
+    "drifter:blank_mirror_sigil",
+    "drifter:shatter_arrow",
+    "drifter:shatter_shard"
+  ]
+}

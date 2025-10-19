@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:shatter_shards"
+    },
+    "title": {
+      "translate": "advancements.one_down_73_to_go.title"
+    },
+    "description": {
+      "translate": "advancements.one_down_73_to_go.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "one_down_73_to_go_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:shatter_shards"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "recipes": [
+      "drifter:shaa_2",
+      "drifter:shaa_3",
+      "drifter:shaa_4",
+      "drifter:shaa_5",
+      "drifter:shaa_6",
+      "drifter:shasd",
+      "drifter:shad",
+      "drifter:sha_1",
+      "drifter:shabul",
+      "drifter:shashel",
+      "drifter:cna",
+      "drifter:mi_1",
+      "drifter:mi_2",
+      "drifter:mi_3",
+      "drifter:mi_4",
+      "drifter:blank",
+      "drifter:shas",
+      "drifter:reflectionsigil"
+    ]
+  },
+  "parent": "drifter:steppin_on_legoss"
+}

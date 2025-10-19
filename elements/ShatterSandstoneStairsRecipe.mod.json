@@ -1,0 +1,48 @@
+{
+  "_fv": 60,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "wooden_stairs",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      },
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      },
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      },
+      {
+        "value": "CUSTOM:ShatterSandstonePlanks"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:ShatterSandstoneStairs"
+    },
+    "name": "shatter_sandstone_stairs_recipe",
+    "namespace": "mod"
+  }
+}

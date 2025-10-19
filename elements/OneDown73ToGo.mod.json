@@ -1,0 +1,44 @@
+{
+  "_fv": 60,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "One Down 73 To Go!",
+    "achievementDescription": "Get A Crystal Shard",
+    "achievementIcon": {
+      "value": "CUSTOM:ShatterShards"
+    },
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": false,
+    "rewardLoot": [],
+    "rewardRecipes": [
+      "Shaa2",
+      "Shaa3",
+      "Shaa4",
+      "Shaa5",
+      "Shaa6",
+      "Shasd",
+      "Shad",
+      "Sha1",
+      "Shabul",
+      "Shashel",
+      "Cna",
+      "Mi1",
+      "Mi2",
+      "Mi3",
+      "Mi4",
+      "Blank",
+      "Shas",
+      "Reflectionsigil"
+    ],
+    "rewardFunction": "No function",
+    "rewardXP": 0,
+    "achievementType": "task",
+    "parent": {
+      "value": "CUSTOM:SteppinOnLegoss"
+    },
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"7\" y=\"115\"><next><block type=\"item_in_inventory\"><value name=\"amount_l\"><block type=\"math_number\"><field name=\"NUM\">1</field></block></value><value name=\"amount_h\"><block type=\"math_number\"><field name=\"NUM\">64</field></block></value><value name=\"item\"><block type=\"mcitem_all\"><field name=\"value\">CUSTOM:ShatterShards</field></block></value></block></next></block></xml>"
+  }
+}

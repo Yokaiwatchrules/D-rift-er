@@ -1,0 +1,175 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "glass_box_boss.png",
+          "use1Xscale": false,
+          "x": 28,
+          "y": -60
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Fractalis3d"
+          },
+          "scale": 50,
+          "rotationX": 45,
+          "followMouseMovement": false,
+          "x": 339,
+          "y": 215
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_riftwright",
+          "text": {
+            "fixedValue": "You’re just another obstacle."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 39,
+          "y": 124
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hey_who_woke_me_up",
+          "text": {
+            "fixedValue": "I know you’re after the Mirror Core, "
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 152
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_none_of_it_good",
+          "text": {
+            "fixedValue": "so let’s make this simple:"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 161
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_if_you_beat_me_you_get_my_mirro",
+          "text": {
+            "fixedValue": "If you beat me, you get my Mirror Core."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 179
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_if_i_win_i_get_to_emote",
+          "text": {
+            "fixedValue": "If I win, I get to  emote on your grave."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 33,
+          "y": 188
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_answer",
+          "image": "ans_big_tinker.png",
+          "hoveredImage": "ans_big_tinker_hover.png",
+          "onClick": {
+            "name": "Fractans1pro"
+          },
+          "x": 30,
+          "y": 116
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ill_break_you_like_the_rest",
+          "text": {
+            "fixedValue": " I’ll break you like the rest."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 39,
+          "y": 133
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_answer1",
+          "image": "tinker_answer.png",
+          "hoveredImage": "tinker_answer_hover.png",
+          "onClick": {
+            "name": "Fractans2pro"
+          },
+          "x": 30,
+          "y": 86
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_deal",
+          "text": {
+            "fixedValue": "Deal."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 39,
+          "y": 98
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 22,
+      "oy": 12,
+      "snapOnGrid": true
+    }
+  }
+}

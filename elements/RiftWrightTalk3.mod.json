@@ -1,0 +1,188 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "tinker_box_1.png",
+          "use1Xscale": false,
+          "x": 28,
+          "y": -60
+        }
+      },
+      {
+        "type": "entitymodel",
+        "data": {
+          "entityModel": {
+            "name": "Rightwright3drender"
+          },
+          "scale": 80,
+          "rotationX": 45,
+          "followMouseMovement": false,
+          "x": 366,
+          "y": 214
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_hrrrm_not_every_day_someone_stu",
+          "text": {
+            "fixedValue": "But— I don’t just give Drifters away. If you want one, -"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 152
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_youve_got_that_look_the_kind_o",
+          "text": {
+            "fixedValue": "you’re going to earn it. Deep in the Rift, there are-"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 161
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_to_go_fast",
+          "text": {
+            "fixedValue": "I can’t reach… things I need."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 170
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_this_beauty_rides_the_air_itself",
+          "text": {
+            "fixedValue": "You bring them back, and the Drifter is yours."
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 42,
+          "y": 179
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_answer",
+          "image": "tinker_answer.png",
+          "hoveredImage": "tinker_answer_hover.png",
+          "onClick": {
+            "name": "Rift3toans3"
+          },
+          "x": 27,
+          "y": 112
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_answer1",
+          "image": "tinker_answer.png",
+          "hoveredImage": "tinker_answer_hover.png",
+          "onClick": {
+            "name": "Rift3toans2"
+          },
+          "x": 27,
+          "y": 88
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tinker_answer2",
+          "image": "tinker_answer.png",
+          "hoveredImage": "tinker_answer_hover.png",
+          "onClick": {
+            "name": "Rift3toans1"
+          },
+          "x": 27,
+          "y": 64
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_tell_me_where_to_go",
+          "text": {
+            "fixedValue": "Just tell me where to go!"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 34,
+          "y": 76
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_what_exactly_am_i_bringing_back",
+          "text": {
+            "fixedValue": "What exactly am I bringing back?"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 35,
+          "y": 101
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_why_should_i_risk_my_neck_for_a",
+          "text": {
+            "fixedValue": "Isn't It just some dumb board?"
+          },
+          "color": {
+            "value": -3342388,
+            "falpha": 0.0
+          },
+          "x": 35,
+          "y": 124
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 14,
+      "sy": 16,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

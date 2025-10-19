@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "item": "drifter:latine_ingot"
+    },
+    "title": {
+      "translate": "advancements.its_latime.title"
+    },
+    "description": {
+      "translate": "advancements.its_latime.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "its_latime_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "drifter:latine_ingot"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 0,
+    "recipes": [
+      "drifter:eed",
+      "drifter:latine_2",
+      "drifter:latine_1",
+      "drifter:latine_3",
+      "drifter:latine_4",
+      "drifter:latine_5",
+      "drifter:latine_6",
+      "drifter:latine_7",
+      "drifter:latine_8",
+      "drifter:latine_9",
+      "drifter:latine_10",
+      "drifter:latine_11",
+      "drifter:latine_12",
+      "drifter:latine_13",
+      "drifter:lati"
+    ]
+  },
+  "parent": "drifter:i_forgor"
+}

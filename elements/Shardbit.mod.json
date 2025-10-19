@@ -1,0 +1,19 @@
+{
+  "_fv": 60,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": {
+      "value": "CUSTOM:ShatterArrow"
+    },
+    "showParticles": true,
+    "actionSound": {
+      "value": "block.glass.fall"
+    },
+    "igniteFire": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 3,
+    "entityModel": "Modelspectral_arrow",
+    "customModelTexture": "shard.png"
+  }
+}
