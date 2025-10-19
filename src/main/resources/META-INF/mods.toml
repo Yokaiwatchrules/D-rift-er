@@ -7,8 +7,10 @@ modId="drifter"
 version="1.0.0"
 displayName="D(rift)er"
 displayURL="https://mcreator.net"
+logoFile="logo.png"
 credits="heheheh"
 authors="DC, MCreator"
+description="A mod for the 2025 Future Modjam!"
 
 # Start of user code block mod configuration
 # End of user code block mod configuration
