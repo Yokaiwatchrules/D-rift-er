@@ -12,8 +12,8 @@
         "value": "Blocks.AIR"
       }
     ],
-    "spacing": 8,
-    "separation": 4,
+    "spacing": 12,
+    "separation": 6,
     "restrictionBiomes": [
       {
         "value": "CUSTOM:ForgottenPlains"

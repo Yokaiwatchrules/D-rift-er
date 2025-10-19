@@ -9,8 +9,8 @@
         "value": "Blocks.STRUCTURE_BLOCK"
       }
     ],
-    "spacing": 15,
-    "separation": 8,
+    "spacing": 22,
+    "separation": 10,
     "restrictionBiomes": [
       {
         "value": "CUSTOM:ForgottenPlains"
